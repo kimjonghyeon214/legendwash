@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kimjonghyeon214.github.io/legendwash/sitemap.xml
